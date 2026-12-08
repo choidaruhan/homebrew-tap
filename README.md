@@ -7,5 +7,5 @@ brew tap choidaruhan/byeoljari
 brew install byeoljari
 ```
 
-Prebuilt binaries are taken from the GitHub release for each tag. macOS is
-arm64 only; Intel macOS has no release asset yet.
+Prebuilt binaries are taken from the GitHub release for each tag. Supported:
+macOS arm64 and Linux x86_64. Intel macOS is not supported.
