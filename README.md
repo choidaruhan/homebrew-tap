@@ -3,7 +3,7 @@
 Homebrew tap for [byeoljari](https://github.com/choidaruhan/byeoljari).
 
 ```bash
-brew tap choidaruhan/byeoljari
+brew tap choidaruhan/tap
 brew install byeoljari
 ```
 
