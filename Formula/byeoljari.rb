@@ -1,20 +1,20 @@
 class Byeoljari < Formula
   desc "Find the right agent skill for the task, and load only that one"
   homepage "https://github.com/choidaruhan/byeoljari"
-  version "0.6.0"
+  version "0.6.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/choidaruhan/byeoljari/releases/download/v0.6.0/byeoljari-aarch64-apple-darwin.tar.gz"
-      sha256 "c69e0d2c64fa85d7065cac2412a3474ae5f4c3e9738549cae9f599f9096ccd49"
+      url "https://github.com/choidaruhan/byeoljari/releases/download/v0.6.1/byeoljari-aarch64-apple-darwin.tar.gz"
+      sha256 "d778ee8d050eeb9af04d2557ff13292b7ee0f5b71695533cea3567cd2adb71e7"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/choidaruhan/byeoljari/releases/download/v0.6.0/byeoljari-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "469dcd22f34556d4f0a94d002186a590d0c8f32358d442fa1491b02e538a75ce"
+      url "https://github.com/choidaruhan/byeoljari/releases/download/v0.6.1/byeoljari-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "ec72afeff14c73d44b4a56193d1b566b7726032dc225cd8f0834663229263292"
     end
   end
 
